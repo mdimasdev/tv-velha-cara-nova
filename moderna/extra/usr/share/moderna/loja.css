@@ -1,0 +1,72 @@
+/* Loja da LG no estilo da tela inicial. 1rem = 10 px. Só cores, letras, cantos e sombras: as medidas que o JavaScript da LG usa para rolar ficam. */
+html, body { background: #d9dce2 !important; color: #55585e !important; }
+html:not([lang|="ja"]):not([lang|="hk"]) div { font-family: "LG Display-Regular", "LG Display-Light" !important; }
+.panels-viewport .page { background: -webkit-linear-gradient(-35deg, #dde1ea 0%, #ebecef 38%, #c2c7cf 72%, #d6dae2 100%) !important; }
+.panels-viewport .page:before { background: transparent !important; }
+
+/* título */
+.panel-header { border-color: transparent !important; margin-left: 5.1rem !important; }
+.panel-title { padding-top: 4.2rem !important; font-size: 4.2rem !important; line-height: 1.3 !important; color: #1c1c1e !important; }
+.panel-title .text, .popup-title .text { text-transform: none !important; -webkit-text-stroke: .05rem; }
+.btn .text, .btn-popup .text { text-transform: capitalize !important; }
+.panel-sub { margin-top: 0 !important; color: #55585e !important; }
+
+/* filtros à esquerda */
+.panel-menu { margin-left: 4rem !important; width: 20rem !important; }
+.menu-list-depth { height: 4.4rem !important; line-height: 4.4rem !important; padding-left: 1.4rem !important; border-radius: 1.6rem; color: #1c1c1e !important; font-size: 1.9rem !important; }
+.menu-list-depth .icon-bullet { margin-top: 1.7rem !important; background-color: #6a5cff !important; }
+.menu-list-depth.focus, .hover-mode .menu-list-depth:hover { background: -webkit-linear-gradient(top, #2c2e33, #0c0d0f) !important; color: #fff !important; }
+
+/* cartões dos aplicativos */
+.item-apps, .item-premium { border-color: transparent !important; border-radius: 1.8rem; background: -webkit-linear-gradient(top, #fff, #eef0f3) !important; box-shadow: 0 .4rem 1.2rem rgba(16, 20, 28, .16); }
+.item-apps .item-thumb, .item-premium .item-thumb { border-radius: 1.5rem; }
+.item-apps .item-tit, .item-premium .item-tit { color: #1c1c1e !important; padding-top: 2.6rem !important; }
+.item-date, .app-category, .item-price, .list-price { color: #55585e !important; }
+body:not(.hover-mode) .item-apps.focus, body.hover-mode .item-apps:hover, body:not(.hover-mode) .item-premium.focus, body.hover-mode .item-premium:hover { border-color: transparent !important; background: -webkit-linear-gradient(top, #2c2e33, #0c0d0f) !important; box-shadow: 0 .6rem 1.6rem rgba(16, 20, 28, .35) !important; }
+.item-apps.focus .item-tit, .hover-mode .item-apps:hover .item-tit, .item-premium.focus .item-tit, .item-apps.focus .item-price, .item-apps.focus .list-price, .item-apps.focus .app-category { color: #fff !important; }
+.wrap-no-data { background: rgba(255, 255, 255, .5) !important; border-radius: 2.6rem; }
+.wrap-no-data > .text { color: #1c1c1e !important; }
+
+/* página do aplicativo */
+.detail-brief { margin-left: 5.1rem !important; width: 25rem !important; }
+.detail-brief .item-thumb { border-radius: 1.8rem; box-shadow: 0 .6rem 1.6rem rgba(16, 20, 28, .2); }
+.detail-brief .btn-large { width: 100%; padding: 0 !important; }
+.detail-brief .btn-large .area-text { width: 100% !important; max-width: 100% !important; }
+.detail-brief .brief-info { padding-left: .4rem; color: #55585e !important; }
+.sec-title { text-transform: none !important; color: #55585e !important; border-bottom-color: #b9bec6 !important; }
+.sec-title:first-letter { text-transform: uppercase; }
+.sec-info-brief .info-cont { color: #1c1c1e !important; font-size: 2.6rem !important; line-height: 1 !important; }
+.synopsis-info, .synopsis-text { color: #1c1c1e !important; opacity: 1 !important; }
+.synopsis-notice { color: #55585e !important; }
+.item-trailer-apps .item-thumb { border-radius: 1.4rem; background-color: #17191f !important; }
+body:not(.hover-mode) .item-image.focus, body.hover-mode .item-image:hover { border-color: #1c1c1e !important; border-radius: 1.8rem; background: #1c1c1e !important; }
+.btn-more { color: #1c1c1e !important; border-radius: 1.6rem; }
+.btn-more .icon { display: none !important; }
+body:not(.hover-mode) .btn-more.focus, body.hover-mode .btn-more:hover { background: #1c1c1e !important; color: #fff !important; }
+
+/* botões */
+.btn, .btn-popup { border-color: transparent !important; background: -webkit-linear-gradient(top, #fff, #e9ebee) !important; color: #1c1c1e !important; }
+.btn { box-shadow: 0 .3rem .9rem rgba(16, 20, 28, .18); }
+body:not(.hover-mode) .btn.focus, body.hover-mode .btn.blank:hover, .btn.pressed, body:not(.hover-mode) .btn-popup.focus, body.hover-mode .btn-popup.blank:hover, .btn-popup.pressed { background: -webkit-linear-gradient(top, #6a5cff, #5a4bee) !important; color: #fff !important; }
+.btn.blank.disabled, .btn-popup.disabled { background: #cfd3da !important; color: #8d929b !important; box-shadow: none; }
+.progress-apps { background-color: #c3c7cd !important; border-radius: .2rem; }
+.progress-down .progress-bar { background-color: #6a5cff !important; }
+.scroll .icon { background-color: #1c1c1e !important; border-color: #1c1c1e !important; }
+.scroll .icon.focus { background-color: #6a5cff !important; border-color: #6a5cff !important; }
+.scroll .icon.disabled { opacity: .18 !important; }
+.scroll-bar { background-color: #8d929b !important; }
+.btn-panels-back { background: transparent !important; color: #55585e !important; font-size: 1.7rem !important; padding-left: 5.1rem !important; }
+.btn-panels-back .icon { display: none !important; }
+.btn-panels-back .btn-panels-text { margin-left: 0 !important; }
+.btn-panels-back .btn-panels-text:before { content: "\2039\00a0\00a0"; }
+/* "Back" está fixo em inglês no código da loja; o lang é posto por web.h */
+html[lang="pt-BR"] .btn-panels-back .btn-panels-text { font-size: 0 !important; }
+html[lang="pt-BR"] .btn-panels-back .btn-panels-text:before { font-size: 1.7rem; content: "\2039\00a0\00a0Voltar"; }
+body:not(.hover-mode) .btn-panels-back.focus, body.hover-mode .btn-panels-back:hover { color: #1c1c1e !important; -webkit-text-stroke: .05rem; }
+.wrap-spinner .spinner, .item-thumb .spinner { box-shadow: 0 .4rem 1.4rem rgba(16, 20, 28, .25); }
+
+/* avisos da loja: o mesmo cartão escuro do resto da TV */
+.popup-basic { left: 4rem !important; right: 4rem !important; bottom: 3rem !important; width: auto !important; border-radius: 2.4rem; background: -webkit-linear-gradient(top, #343843, #17191f) !important; box-shadow: 0 0 0 .15rem rgba(255, 255, 255, .18), 0 1rem 3rem rgba(16, 20, 28, .45); }
+.popup-header { border-bottom-color: rgba(255, 255, 255, .18) !important; }
+.popup-title { font-size: 2.8rem !important; color: #fff !important; }
+.popup-cont { font-size: 1.9rem !important; color: #e6e8ec !important; }
