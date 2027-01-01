@@ -1,6 +1,6 @@
 # TV velha, cara nova
 
-Peguei uma TV LG antiga (43LH5700, de antes do webOS chegar nessa linha) e refiz a interface dela: tela inicial, ajustes,
+Peguei uma TV LG antiga (43LH5700, com o sistema SimpleSmart, sem webOS) e refiz a interface dela: tela inicial, ajustes,
 canais, rede, avisos e até a loja de aplicativos, em português e mais leve.
 
 ![Tela inicial nova, com saudação e clima](telas/moderna-clima.png)
@@ -49,7 +49,7 @@ No fim aparece um endereço com `token`: abra no navegador e use as duas TVs, a 
 | Voltar à interface da LG | `./interface.sh original` |
 | Pôr a nova de volta | `./interface.sh moderna` |
 | Compilar e testar uma mudança | `./testar.sh` |
-| Abrir o laboratório de novo | `./iniciar-laboratorio.sh` |
+| Abrir o laboratório depois de reiniciar o PC (ligue as TVs na página) | `./iniciar-laboratorio.sh` |
 
 Outra cidade no clima: troque nome, latitude, longitude e fuso no começo de [moderna/src/clima.h](moderna/src/clima.h).
 
