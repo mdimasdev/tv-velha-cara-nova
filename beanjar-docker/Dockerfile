@@ -2,8 +2,8 @@
 # Passos de docs/user/getting-started.md: epk2extract compilado, pacotes oficiais conferidos.
 FROM debian:trixie AS epk
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates git build-essential cmake liblzo2-dev libssl-dev zlib1g-dev
-RUN git clone --depth 1 https://github.com/openlgtv/epk2extract.git /src
 WORKDIR /src
+RUN git init -q && git fetch -q --depth 1 https://github.com/openlgtv/epk2extract.git 8631d610cb0f8f5205fd21d01f27f268451953c6 && git checkout -q FETCH_HEAD
 RUN CMAKE_FLAGS=-DCMAKE_BUILD_TYPE=Test ./build.sh
 RUN mkdir /out && cp build_linux/epk2extract build_linux/*.pem build_linux/*.key /out/
 
