@@ -43,6 +43,12 @@ da 43LH5700 (arquivo `.epk`), que você baixa no site da LG. Ele não está aqui
 
 No fim aparece um endereço com `token`: abra no navegador e use as duas TVs, a `lg43` (original) e a `lg43-moderna`.
 
+A TV começa em inglês. Na `lg43-moderna`, abra a engrenagem da tela inicial e:
+
+1. General > Language: escolha Português.
+2. Geral > Local > País de Serviços LG: escolha Brasil.
+3. Ligue a internet com o primeiro comando abaixo. A loja pede para você ler e aceitar os termos da LG.
+
 | Para | Comando |
 |---|---|
 | Ligar a internet da TV (servidores reais da LG) | `./internet.sh liga lg` |
